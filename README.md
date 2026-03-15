@@ -79,6 +79,8 @@ The framework abstracts the complexity of container breakout techniques into reu
 | **Exploit Modules** | Individual exploitation techniques | `bin/`, `modules/` |
 | **Theme Engine** | Operational UI customization | `themes/` |
 
+For folder conventions and naming standards, see `docs/STRUCTURE.md`.
+
 ---
 
 ## 🚀 Installation

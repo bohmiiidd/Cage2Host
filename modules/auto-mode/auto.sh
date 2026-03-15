@@ -39,7 +39,7 @@ crt()   { echo -e "${PURPLE}[CRITICAL]${RESET} $1"; }
 #   CLEAN TOOL AUTO-LOADER
 # ============================================
 
-TOOLS_DIR="$(dirname "$0")/modules/auto-mode"
+TOOLS_DIR="$(cd "$(dirname "$0")" && pwd)"
 
 load_tool() {
     local name="$1"
